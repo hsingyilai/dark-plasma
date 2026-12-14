@@ -96,3 +96,6 @@ Notes/
 Python/
 Trapped Dark Matter/
 
+
+# simulation outputs (N-body checkpoints are written to the working directory)
+*.npy
